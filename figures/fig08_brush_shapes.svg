@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="320" viewBox="0 0 760 320" role="img" fill="#0f172a">
+  <defs>
+    <style>
+      text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .title { font-size: 14px; font-weight: 700; fill: #0f172a; }
+      .sub { font-size: 11px; font-weight: 600; fill: #475569; }
+      .lbl { font-size: 11.5px; font-weight: 600; }
+      .sm { font-size: 10px; fill: #475569; }
+      .xs { font-size: 9.5px; fill: #64748b; }
+    </style>
+
+  </defs>
+  <rect width="760" height="320" fill="#ffffff" rx="8"/>
+<text x="20" y="26" class="title">The Six Workhorse Brush Shapes &amp; Their Signature Marks</text>
+  <rect x="20" y="42" width="114" height="260" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <rect x="72.0" y="138" width="10" height="58" rx="3" fill="#92400e"/>
+  <rect x="70.0" y="110" width="14" height="30" rx="1" fill="#cbd5e1" stroke="#64748b" stroke-width="1"/>
+  <path d="M 70.0 110 C 66.0 88, 73.0 68, 77.0 58 C 81.0 68, 88.0 88, 84.0 110 Z" fill="#1e293b"/>
+  <path d="M 36 228 C 56 218, 84 216, 118 230 C 84 238, 54 236, 36 228 Z" fill="#2563eb"/>
+  <text x="77.0" y="210" text-anchor="middle" class="xs" font-weight="600">Mark Profile</text>
+  <text x="77.0" y="262" text-anchor="middle" class="lbl">Round</text>
+  <text x="77.0" y="278" text-anchor="middle" class="xs">Detailing, washes, varied</text>
+  <text x="77.0" y="291" text-anchor="middle" class="xs">line</text>
+  <rect x="141" y="42" width="114" height="260" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <rect x="193.0" y="138" width="10" height="58" rx="3" fill="#92400e"/>
+  <rect x="191.0" y="110" width="14" height="30" rx="1" fill="#cbd5e1" stroke="#64748b" stroke-width="1"/>
+  <rect x="188.0" y="66" width="20" height="44" rx="1" fill="#1e293b"/>
+  <rect x="159" y="217" width="78" height="22" fill="#2563eb"/>
+  <text x="198.0" y="210" text-anchor="middle" class="xs" font-weight="600">Mark Profile</text>
+  <text x="198.0" y="262" text-anchor="middle" class="lbl">Flat</text>
+  <text x="198.0" y="278" text-anchor="middle" class="xs">Crisp edges, blocking</text>
+  <text x="198.0" y="291" text-anchor="middle" class="xs">in planes</text>
+  <rect x="262" y="42" width="114" height="260" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <rect x="314.0" y="138" width="10" height="58" rx="3" fill="#92400e"/>
+  <rect x="312.0" y="110" width="14" height="30" rx="1" fill="#cbd5e1" stroke="#64748b" stroke-width="1"/>
+  <rect x="309.0" y="84" width="20" height="26" rx="1" fill="#1e293b"/>
+  <rect x="286" y="218" width="32" height="20" fill="#2563eb"/>
+  <rect x="324" y="218" width="30" height="20" fill="#2563eb" fill-opacity="0.7"/>
+  <text x="319.0" y="210" text-anchor="middle" class="xs" font-weight="600">Mark Profile</text>
+  <text x="319.0" y="262" text-anchor="middle" class="lbl">Bright</text>
+  <text x="319.0" y="278" text-anchor="middle" class="xs">Short, stiff; bold</text>
+  <text x="319.0" y="291" text-anchor="middle" class="xs">impasto marks</text>
+  <rect x="383" y="42" width="114" height="260" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <rect x="435.0" y="138" width="10" height="58" rx="3" fill="#92400e"/>
+  <rect x="433.0" y="110" width="14" height="30" rx="1" fill="#cbd5e1" stroke="#64748b" stroke-width="1"/>
+  <path d="M 431.0 110 L 431.0 84 A 9 18 0 0 1 449.0 84 L 449.0 110 Z" fill="#1e293b"/>
+  <rect x="401" y="218" width="78" height="20" rx="10" fill="#2563eb"/>
+  <text x="440.0" y="210" text-anchor="middle" class="xs" font-weight="600">Mark Profile</text>
+  <text x="440.0" y="262" text-anchor="middle" class="lbl">Filbert</text>
+  <text x="440.0" y="278" text-anchor="middle" class="xs">Soft curved edges;</text>
+  <text x="440.0" y="291" text-anchor="middle" class="xs">portraits/petals</text>
+  <rect x="504" y="42" width="114" height="260" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <rect x="556.0" y="138" width="10" height="58" rx="3" fill="#92400e"/>
+  <rect x="554.0" y="110" width="14" height="30" rx="1" fill="#cbd5e1" stroke="#64748b" stroke-width="1"/>
+  <path d="M 555.0 110 L 533.0 74 Q 561.0 60 589.0 74 L 567.0 110 Z" fill="#1e293b"/>
+  <path d="M 522 217.5 Q 561.0 213.5 600 217.5" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+  <path d="M 522 221.0 Q 561.0 217.0 600 221.0" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+  <path d="M 522 224.5 Q 561.0 220.5 600 224.5" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+  <path d="M 522 228.0 Q 561.0 224.0 600 228.0" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+  <path d="M 522 231.5 Q 561.0 227.5 600 231.5" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+  <path d="M 522 235.0 Q 561.0 231.0 600 235.0" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+  <path d="M 522 238.5 Q 561.0 234.5 600 238.5" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="561.0" y="210" text-anchor="middle" class="xs" font-weight="600">Mark Profile</text>
+  <text x="561.0" y="262" text-anchor="middle" class="lbl">Fan</text>
+  <text x="561.0" y="278" text-anchor="middle" class="xs">Blending softly, grass</text>
+  <text x="561.0" y="291" text-anchor="middle" class="xs">&amp; foliage</text>
+  <rect x="625" y="42" width="114" height="260" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <rect x="677.0" y="138" width="10" height="58" rx="3" fill="#92400e"/>
+  <rect x="675.0" y="110" width="14" height="30" rx="1" fill="#cbd5e1" stroke="#64748b" stroke-width="1"/>
+  <path d="M 679.0 110 L 680.5 60 L 682.0 54 L 683.5 60 L 685.0 110 Z" fill="#1e293b"/>
+  <path d="M 641 234 C 661 214, 693 242, 723 218" fill="none" stroke="#2563eb" stroke-width="2.2" stroke-linecap="round"/>
+  <text x="682.0" y="210" text-anchor="middle" class="xs" font-weight="600">Mark Profile</text>
+  <text x="682.0" y="262" text-anchor="middle" class="lbl">Liner / Rigger</text>
+  <text x="682.0" y="278" text-anchor="middle" class="xs">Long thin branches,</text>
+  <text x="682.0" y="291" text-anchor="middle" class="xs">rigging, scripts</text>
+</svg>
