@@ -1,6 +1,6 @@
 # The "Pro Enough" Guide to Sketching, Drawing & Painting
 
-**By Sam Posten, ProEnough LLC** · [proenough.com](https://proenough.com/guides3/) · Edition 1.0 (December 2026) · Free under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+**By Sam Posten, ProEnough LLC** · [proenough.com](https://proenough.com) · Edition 1.0 (December 2026) · Free under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
 Welcome! If you've ever stared at a blank sketchbook page, sighed, and said, *"I can't even draw a stick figure,"* this guide was written specifically for you. Somewhere around fourth grade, most of us decided that drawing and painting are mysterious genetic superpowers handed out at birth—either you're "an art person," or you're stuck drawing lopsided stick figures for the rest of your life.
 
@@ -12,7 +12,7 @@ Here is how we'll get there. **Part 1** dismantles the "talent" myth, explains h
 
 Grab a plain `#2` pencil and a sheet of ordinary printer paper—you already own everything you need for the first half of this book. Let's start making marks.
 
-*Last updated: December 2026. The latest edition always lives at [proenough.com/guides3/](https://proenough.com/guides3/). Drawing and painting physics haven't changed in five hundred years, though digital tablets, apps, and supply prices shift over time—double-check current models when buying gear.*
+*Last updated: December 2026. The latest edition always lives at [proenough.com/guides](https://proenough.com/guides/). Drawing and painting physics haven't changed in five hundred years, though digital tablets, apps, and supply prices shift over time—double-check current models when buying gear.*
 
 ---
 
@@ -1342,4 +1342,4 @@ You've got the "Pro Enough" foundation—now it's all about joyful mileage and s
 
 Want stronger single-source reference photos for your paintings? Pair this guide with ***The "Pro Enough" Guide to Digital Photography***.
 
-Every artist carries around roughly one hundred awkward, lopsided, muddy early drawings inside their pencil before the confident ones start flowing smoothly. **Your job isn't to avoid those first hundred awkward sketches—it's to enjoy knocking them out as cheerfully and curiously as possible.** Date the corner, note one thing you learned, turn the page, and pick up your pencil again tomorrow. Source & latest edition: [proenough.com/guides3/](https://proenough.com/guides3/) · [github.com/sposten/DrawingPaintingPE](https://github.com/sposten/DrawingPaintingPE).
+Every artist carries around roughly one hundred awkward, lopsided, muddy early drawings inside their pencil before the confident ones start flowing smoothly. **Your job isn't to avoid those first hundred awkward sketches—it's to enjoy knocking them out as cheerfully and curiously as possible.** Date the corner, note one thing you learned, turn the page, and pick up your pencil again tomorrow. Source & latest edition: [proenough.com/guides](https://proenough.com/guides/) · [github.com/sposten/DrawingPaintingPE](https://github.com/sposten/DrawingPaintingPE).

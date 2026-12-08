@@ -32,4 +32,4 @@ This guide is licensed [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa
 
 Be kind and assume good intent. Critique the text, not the person. The maintainer may close or lock discussions that aren't respectful.
 
-The latest edition of every guide in Batch 3 is at [proenough.com/guides3/](https://proenough.com/guides3/).
+The latest edition of every guide in the series is at [proenough.com/guides](https://proenough.com/guides/).
